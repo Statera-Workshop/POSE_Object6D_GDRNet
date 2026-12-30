@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| GDR-Net | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.940 | 1 / 1 |
+| GDR-Net | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.940 | 3 / 3 |
 
 ## Method
 
@@ -27,6 +27,10 @@ Value: share of images with ADD below 10 % of the object diameter.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `pp_gdrnet` | 0.940 | 0.001 | 0.201 | 2.522 -> 0.416 | pass |
+| 778 | `pp_gdrnet_s778` | 0.949 | 0.000 | 0.200 | 2.544 -> 0.417 | pass |
+| 779 | `pp_gdrnet_s779` | 0.947 | 0.000 | 0.200 | 2.495 -> 0.416 | pass |
+
+All 3 finished seeds: mean 0.946, range 0.940 - 0.949 (failed runs included).
 
 ![training loss](curve.png)
 
