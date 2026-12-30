@@ -1,0 +1,31 @@
+{
+  "model": "pp_gdrnet",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "ADD_0.1d",
+  "value": 0.9404296875,
+  "baseline": 0.0009765625,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.201
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 13:23:19",
+  "extra": {
+    "params": 2718829,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 777,
+    "bs": 32,
+    "simple_reference": 0.0009765625,
+    "train_min": 2.8,
+    "peak_vram_gb": 0.34,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.5221769956747693,
+  "last10_loss": 0.4162762782226006,
+  "steps": 12000,
+  "gpu_h": 0.047,
+  "end": "2026-12-30 13:26:08"
+}

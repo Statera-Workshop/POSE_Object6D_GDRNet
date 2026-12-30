@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_gdrnet_model.pth",
+      "run": "pp_gdrnet",
+      "sha256": "67c46961dbdffe9a45563dae3520e8e66fecf6cd2f8a5f1d944131c78c579bb8",
+      "mb": 10.9
+    }
+  ]
+}
